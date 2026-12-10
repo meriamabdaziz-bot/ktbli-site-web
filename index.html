@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ktibli accompagne les écrivains tunisiens de l'idée à la publication de leur livre.">
+  <title>Ktibli – De votre idée à votre livre</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Ktibli, accueil">
+      <span class="brand-mark">ك</span>
+      <span>Ktibli</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="#services" data-fr="Services" data-ar="خدماتنا">Services</a>
+      <a href="#etapes" data-fr="Comment ça marche" data-ar="كيف نعمل">Comment ça marche</a>
+      <a href="#contact" data-fr="Contact" data-ar="اتصل بنا">Contact</a>
+    </nav>
+
+    <button class="language-button" id="languageToggle" type="button" aria-label="Changer de langue">
+      العربية
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-content">
+        <p class="eyebrow" data-fr="Votre histoire mérite d’être publiée" data-ar="قصتك تستحق أن تُنشر">
+          Votre histoire mérite d’être publiée
+        </p>
+        <h1 data-fr="De votre idée à votre <span>livre</span>." data-ar="من فكرتك إلى <span>كتابك</span>.">
+          De votre idée à votre <span>livre</span>.
+        </h1>
+        <p class="hero-description"
+           data-fr="Ktibli accompagne les écrivains tunisiens à chaque étape : écriture, correction et publication."
+           data-ar="كتّبلي ترافق الكتّاب التونسيين في كل خطوة: الكتابة والتصحيح والنشر.">
+          Ktibli accompagne les écrivains tunisiens à chaque étape : écriture, correction et publication.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact"
+             data-fr="Parlons de votre projet" data-ar="لنتحدث عن مشروعك">Parlons de votre projet</a>
+          <a class="button button-secondary" href="#services"
+             data-fr="Découvrir nos services" data-ar="اكتشف خدماتنا">Découvrir nos services</a>
+        </div>
+        <p class="hero-note" data-fr="Un espace pour les idées d’ici." data-ar="مساحة لأفكار من هنا.">
+          Un espace pour les idées d’ici.
+        </p>
+      </div>
+
+      <div class="hero-card" aria-label="Illustration d'un livre">
+        <div class="book">
+          <span class="book-small" data-fr="VOTRE HISTOIRE" data-ar="قصتك">VOTRE HISTOIRE</span>
+          <span class="book-title" data-fr="Le début<br>de tout" data-ar="بداية<br>كل شيء">Le début<br>de tout</span>
+          <span class="book-author" data-fr="ÉCRIT PAR VOUS" data-ar="بقلمك">ÉCRIT PAR VOUS</span>
+        </div>
+        <span class="floating-sparkle sparkle-one">✦</span>
+        <span class="floating-sparkle sparkle-two">✳</span>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="section-heading">
+        <p class="eyebrow" data-fr="Tout au même endroit" data-ar="كل ما تحتاجه في مكان واحد">Tout au même endroit</p>
+        <h2 data-fr="Votre livre, étape par étape" data-ar="كتابك، خطوة بخطوة">Votre livre, étape par étape</h2>
+        <p data-fr="Les bons services et les bons partenaires pour faire avancer votre projet."
+           data-ar="الخدمات والشركاء المناسبون لمساعدتك على تطوير مشروعك.">
+          Les bons services et les bons partenaires pour faire avancer votre projet.
+        </p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <span class="service-icon">✍️</span>
+          <h3 data-fr="Aide à l’écriture" data-ar="مساعدة في الكتابة">Aide à l’écriture</h3>
+          <p data-fr="Structurez vos idées, trouvez votre voix et avancez avec l’aide de nos accompagnateurs."
+             data-ar="نظّم أفكارك واكتشف أسلوبك وتقدّم بمساعدة مرافقينا.">
+            Structurez vos idées, trouvez votre voix et avancez avec l’aide de nos accompagnateurs.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span class="service-icon">📝</span>
+          <h3 data-fr="Correction & relecture" data-ar="التصحيح والمراجعة">Correction & relecture</h3>
+          <p data-fr="Améliorez vos textes en arabe ou en français grâce à une relecture professionnelle."
+             data-ar="حسّن نصوصك بالعربية أو الفرنسية من خلال مراجعة احترافية.">
+            Améliorez vos textes en arabe ou en français grâce à une relecture professionnelle.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span class="service-icon">📚</span>
+          <h3 data-fr="Conseils de publication" data-ar="نصائح للنشر">Conseils de publication</h3>
+          <p data-fr="Comprenez les options de publication et préparez votre manuscrit pour la suite."
+             data-ar="اكتشف خيارات النشر وجهّز مخطوطك للخطوة التالية.">
+            Comprenez les options de publication et préparez votre manuscrit pour la suite.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span class="service-icon">🤝</span>
+          <h3 data-fr="Partenaires locaux" data-ar="شركاء محليون">Partenaires locaux</h3>
+          <p data-fr="Trouvez des éditeurs, imprimeurs et traducteurs en Tunisie."
+             data-ar="تواصل مع ناشرين ومطابع ومترجمين في تونس.">
+            Trouvez des éditeurs, imprimeurs et traducteurs en Tunisie.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="process-section" id="etapes">
+      <div class="process-inner">
+        <div class="section-heading">
+          <p class="eyebrow" data-fr="Simple et humain" data-ar="بكل سهولة وإنسانية">Simple et humain</p>
+          <h2 data-fr="Comment ça marche ?" data-ar="كيف نعمل؟">Comment ça marche ?</h2>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <span class="step-number">01</span>
+            <h3 data-fr="Racontez-nous votre idée" data-ar="أخبرنا عن فكرتك">Racontez-nous votre idée</h3>
+            <p data-fr="Présentez votre projet et dites-nous où vous en êtes."
+               data-ar="قدّم مشروعك وأخبرنا أين وصلت.">
+              Présentez votre projet et dites-nous où vous en êtes.
+            </p>
+          </article>
+          <article class="step">
+            <span class="step-number">02</span>
+            <h3 data-fr="Choisissez votre accompagnement" data-ar="اختر نوع المرافقة">Choisissez votre accompagnement</h3>
+            <p data-fr="Nous vous aidons à identifier les services utiles à votre livre."
+               data-ar="نساعدك على اختيار الخدمات المناسبة لكتابك.">
+              Nous vous aidons à identifier les services utiles à votre livre.
+            </p>
+          </article>
+          <article class="step">
+            <span class="step-number">03</span>
+            <h3 data-fr="Faites avancer votre livre" data-ar="تقدّم بكتابك">Faites avancer votre livre</h3>
+            <p data-fr="Avancez à votre rythme avec des professionnels locaux."
+               data-ar="تقدّم بإيقاعك وبمساعدة مختصين محليين.">
+              Avancez à votre rythme avec des professionnels locaux.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-copy">
+        <p class="eyebrow" data-fr="On commence ?" data-ar="هل نبدأ؟">On commence ?</p>
+        <h2 data-fr="Parlez-nous de votre livre." data-ar="حدّثنا عن كتابك.">Parlez-nous de votre livre.</h2>
+        <p data-fr="Une idée, un manuscrit ou une question ? Écrivez-nous."
+           data-ar="لديك فكرة أو مخطوط أو سؤال؟ اكتب لنا.">
+          Une idée, un manuscrit ou une question ? Écrivez-nous.
+        </p>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <label for="name" data-fr="Votre nom" data-ar="اسمك">Votre nom</label>
+        <input id="name" name="name" type="text" required
+               placeholder="Ex. Amira" data-fr-placeholder="Ex. Amira" data-ar-placeholder="مثال: أميرة">
+
+        <label for="email" data-fr="Votre adresse e-mail" data-ar="بريدك الإلكتروني">Votre adresse e-mail</label>
+        <input id="email" name="email" type="email" required
+               placeholder="vous@exemple.com" data-fr-placeholder="vous@exemple.com" data-ar-placeholder="you@example.com">
+
+        <label for="message" data-fr="Parlez-nous de votre projet" data-ar="حدّثنا عن مشروعك">Parlez-nous de votre projet</label>
+        <textarea id="message" name="message" rows="4" required
+                  placeholder="J’écris un livre sur…" data-fr-placeholder="J’écris un livre sur…" data-ar-placeholder="أكتب كتابًا عن..."></textarea>
+
+        <button class="button button-primary" type="submit"
+                data-fr="Envoyer le message" data-ar="إرسال الرسالة">Envoyer le message</button>
+        <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+        <p class="form-note" data-fr="Démo : le formulaire n’envoie pas encore de message."
+           data-ar="نسخة تجريبية: النموذج لا يرسل الرسائل بعد.">
+          Démo : le formulaire n’envoie pas encore de message.
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#accueil">
+      <span class="brand-mark">ك</span>
+      <span>Ktibli</span>
+    </a>
+    <p data-fr="Fait avec soin en Tunisie." data-ar="صُنع بكل عناية في تونس.">Fait avec soin en Tunisie.</p>
+    <span>© <span id="currentYear"></span> Ktibli</span>
+  </footer>
+</body>
+</html>
